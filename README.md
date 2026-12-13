@@ -102,3 +102,12 @@ The original content above remains here unchanged for historical provenance. Fut
 - [fsspec issue #2199](https://github.com/fsspec/filesystem_spec/issues/2199): two baseline-failing concurrent-handle tests that passed against the separately evaluated third-party [PR #2194](https://github.com/fsspec/filesystem_spec/pull/2194).
 
 These are **external laboratory/testing and review results**, not new LuxOS production components, completed upstream merges, or claims of authorship over others' proposals. The upstream checkouts and private project evidence were kept separate from LuxOS production; sensitive local paths and records are not published.
+
+---
+
+## December 13, 2026 — Working Android-to-Linux AI application
+
+**[Read the end-to-end engineering case study](docs/ANDROID_LINUX_INTEGRATION_2026-12-13.md).** A deployed native Android client now communicates with a Linux-hosted local AI backend through a rootless, authenticated relay. Scoped live acceptance demonstrated indexed historical retrieval, locally executed Llama inference, source excerpts, SHA-256 receipt verification and conversation retention after normal application reopening.
+
+An initial response-contract defect was reproduced, corrected with a one-field source change, regression-tested and deployed with backup and rollback controls. The synthesis remains unverified and truncated; the receipt is not an independent Witness signature. General reliability, device autonomy and commercial readiness remain unverified. This is a functioning client/backend prototype, not completion of LuxOS.
+

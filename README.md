@@ -111,3 +111,16 @@ These are **external laboratory/testing and review results**, not new LuxOS prod
 
 An initial response-contract defect was reproduced, corrected with a one-field source change, regression-tested and deployed with backup and rollback controls. The synthesis remains unverified and truncated; the receipt is not an independent Witness signature. General reliability, device autonomy and commercial readiness remain unverified. This is a functioning client/backend prototype, not completion of LuxOS.
 
+---
+
+## December 14, 2026 — From automotive diagnostics to distributed systems
+
+Terry Michael Albertson is an automotive mechanic, founder of Albertson's Mobile Mechanic, LLC, and a self-taught systems developer using AI-assisted engineering. His approach transfers mechanical diagnostic principles to computing: establish a baseline, recognize patterns, isolate faults, test deterministically where practical, verify the repair and preserve evidence. See the [professional profile](docs/PROFESSIONAL_PROFILE.md).
+
+**[New engineering case study: Android edge reliability and release verification](docs/EDGE_RELEASE_RELIABILITY_2026-12-14.md).** Following the December 13 prototype, scoped tests demonstrated supervised local inference, signed artifact delivery, independent expiration checks, process-crash recovery and autonomous updater reporting. Linux also independently verified the retained Android authorization. These results update the earlier December 13 supervision and release-discovery status; automatic installation, recurring central receipt ingestion, physical power-loss durability and full production readiness remain unverified.
+
+### Platform direction: contextual information management
+
+LuxOS is intended to associate files by content, subject, date, source identity, provenance and relationships rather than relying on filenames alone. A numbered screenshot, scanned document or PDF may belong to several contexts without duplicating the original. The objective is to integrate existing catalog, subject-classification and association capabilities into a policy-controlled retrieval workflow. Comprehensive historical classification and automatic indexing across all connected devices and services have not been established.
+
+The wider project also includes a network gateway, a Wi-Fi relay that does not require a cellular subscription, and an operator thin-client development path. These are functional roles and development directions, not a claim of full mesh-wide operational acceptance. Cloud connectivity complements selected local capabilities rather than replacing them. AMM remains an intended practical small-business application; no customer deployment or revenue is implied.

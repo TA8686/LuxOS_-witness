@@ -55,3 +55,19 @@ Open to formal training, mentorship and team environments; portfolio evidence is
 The [Engineering Showcase](ENGINEERING_SHOWCASE_2026-10-18.md) and [October 2026 Status](CURRENT_STATUS_2026-10-18.md) describe what was tested and what remains unfinished. Discuss collaboration or engagement through GitHub. Private evidence, credentials, client/family information and sensitive infrastructure details are not public.
 
 *Prepared with AI writing assistance from operator-supplied project records; Terry Michael Albertson is the project originator and operator.*
+
+---
+
+## December 14, 2026 — Diagnostic approach and recent engineering work
+
+My professional foundation is automotive diagnostics and mechanical repair through Albertson's Mobile Mechanic, LLC. I approach computers as I approach mechanical and electrical systems: establish the symptoms and baseline, identify relationships, use deterministic tests where practical, isolate variables, diagnose root causes, verify corrective work and preserve the results.
+
+I am self-taught in software and systems engineering and use AI-assisted development extensively. I am continuing to learn formal technical terminology and do not claim to have authored every line of code independently. My portfolio emphasizes what I can explain and demonstrate, including where tests failed, how they were corrected, and which capabilities still need work.
+
+Recent documented project results:
+
+- [Android-to-Linux local AI integration](ANDROID_LINUX_INTEGRATION_2026-12-13.md): authenticated native client/backend communication, indexed retrieval, local inference and retained responses.
+- [Android edge reliability and release verification](EDGE_RELEASE_RELIABILITY_2026-12-14.md): device-local inference, supervised services, cryptographic release verification, crash-consistency tests, controlled deployment and autonomous status observation.
+- Contextual information management: integrating existing subject, tag and association capabilities so numbered screenshots, scans and documents can be retrieved by meaning and provenance rather than filenames alone. Comprehensive classification remains a development objective.
+
+I am interested in practical paid opportunities involving troubleshooting, integration, technical operations, testing, automation and small-business systems. I value collaboration and mentorship, and I am prepared to discuss the scope and limitations of my work openly.

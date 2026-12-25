@@ -124,3 +124,8 @@ Terry Michael Albertson is an automotive mechanic, founder of Albertson's Mobile
 LuxOS is intended to associate files by content, subject, date, source identity, provenance and relationships rather than relying on filenames alone. A numbered screenshot, scanned document or PDF may belong to several contexts without duplicating the original. The objective is to integrate existing catalog, subject-classification and association capabilities into a policy-controlled retrieval workflow. Comprehensive historical classification and automatic indexing across all connected devices and services have not been established.
 
 The wider project also includes a network gateway, a Wi-Fi relay that does not require a cellular subscription, and an operator thin-client development path. These are functional roles and development directions, not a claim of full mesh-wide operational acceptance. Cloud connectivity complements selected local capabilities rather than replacing them. AMM remains an intended practical small-business application; no customer deployment or revenue is implied.
+
+
+## Public engineering milestones
+
+See the [public engineering milestones](docs/PUBLIC_MILESTONES.md) for dated results, validation boundaries and proposed research.
